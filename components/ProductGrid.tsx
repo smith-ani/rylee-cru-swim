@@ -6,7 +6,7 @@ export default function ProductGrid() {
     <section className="collection">
       <div className="collection-header">
         <div className="divider" />
-        <h2 className="collection-title">All Swim Items</h2>
+        <h2 className="collection-title">Swim Items</h2>
       </div>
 
       <div className="product-grid">
